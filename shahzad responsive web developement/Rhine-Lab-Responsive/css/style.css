@@ -1,0 +1,346 @@
+@import url('https://fonts.googleapis.com/css2?family=Numans&display=swap');
+
+:root {
+    --rhodes-blue: #6AB7D2;
+    --rhodes-green: #84b620;
+    --rhodes-dark: #191919;
+    --rhodes-gray: #D1D1D1;
+    --rhine-orange: #F09600;
+    --numans: 'Numans', sans-serif;
+    --transition: all 0.3s ease-in-out;
+}
+
+*{
+    transition: var(--transition);
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: var(--numans);
+}
+
+body:hover{
+    cursor: none;
+}
+
+.navbar {
+    padding: 32px 0;
+    font-size: 50px;
+}
+
+.nav-link{
+    margin-left: 41px;
+    font-size: 16px;
+}
+
+.nav-link:hover{
+    cursor: none;
+    color: var(--rhodes-green);
+}
+
+.navbar-toggler:focus,
+.navbar-toggler:active,
+.navbar-toggler-icon:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+.dot{
+    color: var(--rhine-orange)
+}
+
+.hero{
+    padding: 80px 0;
+}
+
+.hero .quote{
+    font-size: 70px;
+    font-weight: 500;
+    line-height: 73px;
+    font-style: italic
+}
+
+.hero .text{
+    font-size: 22px;
+}
+
+.h-line{
+    border-top: 2px solid var(--rhine-orange);
+    width: 20%;
+}
+
+.h-line-fornav{
+    border-top: 2px solid var(--rhine-orange);
+    margin-bottom: 20px
+}
+
+.highlight{
+    color: var(--rhodes-green)
+}
+
+.general-info{
+    font-size: 20px;
+    text-align: justify;
+}
+
+.header{
+    font-weight: 400;
+    font-size: 40px;
+}
+
+.header.leadership{
+    font-size: 30px;
+}
+
+.navbar-nav .nav-link.active{
+    color: var(--rhodes-green);
+}
+
+#kristen, #ahrens, #ferdinand{
+    right: 20%;
+}
+
+h5{
+    font-weight: 600;
+}
+
+.descript{
+    text-align: justify;
+}
+
+.cursor{
+    position: fixed;
+    width: 40px;
+    height: 40px;
+    border: 2px solid var(--rhine-orange);
+    border-radius: 50%;
+    left: 0;
+    top: 0;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    transition: .12s
+}
+
+.cursor2{
+    position: fixed;
+    width: 8px;
+    height: 8px;
+    background-color: var(--rhine-orange);
+    border-radius: 50%;
+    left: 0;
+    top: 0;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    transition: .05s
+}
+
+li::marker{
+    font-size: 0;
+}
+
+.text-information-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.text-information h5{
+    font-size: 50px;
+    font-weight: 700;
+    line-height: 50px;
+    color: var(--rhodes-dark)
+}
+
+.text-information p{
+    font-size: 18px;
+    font-weight: 300;
+    line-height: 30px;
+    padding-top: 30px;
+}
+
+.general-info p{
+    line-height: 40px;
+}
+
+.project-info{
+    font-size: 50px;
+    font-weight: 600;
+}
+
+.project-data{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.project-information-text{
+    text-align: justify;
+    line-height: 40px;
+}
+
+.newsletter h5{
+    font-size: 40px;
+    margin-bottom: 25px;
+}
+
+.carousel-control-prev:hover,
+.carousel-control-next:hover,
+.carousel-indicators li{
+    cursor: none
+}
+
+footer{
+    padding-top: 249px;
+    margin-bottom: 44px;
+}
+
+footer a{
+    font-weight: bold;
+    font-size: 15px;
+    color: var(--rhodes-dark);
+    line-height: 18px;
+}
+
+footer .copy{
+    margin-top: 32px;
+    font-size: 15px;
+    color: var(--rhodes-gray);
+    line-height: 18px;
+    font-weight: 400;
+}
+
+@media only screen and (max-width: 320px){
+    .navbar-brand{
+        font-size: 15px;
+    }
+
+    .quote{
+        font-size: 20px;
+    }
+
+    #kristen, #ahrens, #ferdinand{
+        height: 400px;
+    }
+
+    .header, 
+    .header.leadership, 
+    .header.facilities-info,
+    .header.projects{
+        font-size: 20px;
+    }
+
+    p{
+        font-size: 8px;
+    }
+
+    .general-info p{
+        text-align: left;
+        line-height: 30px;
+        font-size: 12px;
+    }
+
+    .project-information-text{
+        font-size: 12px;
+        text-align: left;
+    }
+}
+
+@media only screen and (min-width: 375px) and (max-width: 700px){
+    #kristen, #ahrens, #ferdinand{
+        height: 500px;
+    }
+}
+
+@media only screen and (max-width: 700px){
+    .hero .quote{
+        font-size: 40px;
+        font-weight: 500;
+        line-height: 73px;
+        font-style: italic
+    }
+}
+
+@media only screen and (max-width: 768px){
+    .logo-contain{
+        width: 100%;
+    }
+
+    .direct-descript{
+        font-size: 15px;
+        text-align: left;
+    }
+
+    p{
+        font-size: 20px;
+    }
+}
+
+@media only screen and (max-width: 1300px){
+    .sector{
+        display: none;
+    }
+
+    .project-info{
+        font-size: 30px;
+    }
+
+    .project-information-text{
+        font-size: 15px;
+        line-height: 30px;
+    }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 1368px){
+    #kristen, #ahrens, #ferdinand{
+        right: 190px;
+    }
+
+    .projects-container{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .project-images{
+        width: 100%;
+    }
+
+    .project-data{
+        width: 100%;
+    }
+
+    .facilities-container{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .text-information-container{
+        width: 100%;
+    }
+
+    .carousel{
+        width: 100%;
+    }
+
+    .text-information{
+        padding: 80px;
+    }
+}
+
+@media only screen and (max-width: 1440px){
+
+    .project-info{
+        font-size: 35px;
+    }
+
+    .newsletter h5{
+        font-size: 30px;
+    }
+
+    .newsletter p{
+        font-size: 12px;
+    }
+}

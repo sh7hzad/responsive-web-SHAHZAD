@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Rhine Lab LLC.</title>
+    <!-- Bootstrap -->
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz" crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+    <!-- CSS -->
+    <link rel="stylesheet" href = "css/style.css">
+    <!-- Animation Lib. -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<body>
+    <!-- Navigation -->
+    <nav data-aos = "slide-down" class="navbar navbar-expand-lg bg-light navbar-light">
+        <div class = "container text-center">
+            <a class="navbar-brand" href="index.html">
+                Rhine <span class = "dot">•</span> Lab
+            </a>
+            <button class="navbar-toggler border-0" style = "cursor: none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="navbar-nav ms-auto">
+                <a class="nav-item nav-link active" type = "button" onclick = "document.getElementsByClassName('about')[0].scrollIntoView();"><span class = "sr-only">About Us</span></a>
+                <a class="nav-item nav-link" type = "button" onclick = "document.getElementsByClassName('leadership')[0].scrollIntoView();">Leadership</a>
+                <a class="nav-item nav-link" type = "button" onclick = "document.getElementsByClassName('facilities')[0].scrollIntoView();">Facilities</a>
+                <a class="nav-item nav-link" type = "button" onclick = "document.getElementsByClassName('header projects')[0].scrollIntoView()">Projects</a>
+            </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero py-5 bg-image-full" 
+            style="background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.1)), 
+            url('images/Rhine_Lab_HQ.png'); background-repeat: no-repeat; background-size: cover">
+        <div class="container-lg mt-5 p-lg-5">
+            <div class = "row mb-4 text-light">
+                <div class = "mt-5 col-md-8">
+                    <div data-aos = "fade-right" data-aos-delay = "200" class = "quote">Solve Intelligence. Think Different.</div>
+                    <div data-aos = "fade-in" data-aos-delay = "400" class = "text mt-5">
+                        Terra's most renowned science and technological research organization. 
+                        Pioneering the future of Terra from the lands below to the stars beyond.
+                    </div>
+                    <div data-aos = "slide-right" class = "mt-3 h-line"></div>
+                    <!-- <button class = "btn mt-4 btn-outline-light btn-sm">Learn More</button> -->
+                </div>
+                <div data-tilt data-tilt-max = "40" class = "logo-contain mb-6 col-md-4 text-center">
+                    <img data-aos = "fade-in" data-aos-delay = "" class = "logo" src="images/rhinelab.png" height = "300px">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us -->
+    <section class = "about">
+        <div data-aos = "fade-in" class = "container mt-5 mb-5">
+            <div class = "general-info mt-5">
+                <div class = "header general-info">ABOUT US</div>
+                <div class = "h-line mb-4 mt-2"></div>
+                <p>Rhine Lab LLC., is a research institute and scientific consortium that 
+                is based in Columbia and headquartered in the nomadic city of Trimounts.
+                It is Terra's most renowned high-tech company, with operations in 
+                    <span class = "highlight">clinical medical services</span>, 
+                    <span class = "highlight">biotechnology</span>,
+                    <span class = "highlight">robotics research and development</span>, 
+                    and many others.</p>
+                <p>Rhine Lab consists of ten business sections with Components Control Section as the
+                   core of the company to lead five scientific research sections and four general affairs sections.</p>
+            </div>
+        </div>
+        <div class = "leadership mt-5 container">
+            <div data-aos = "fade-in" class = "header leadership mt-5"> LEADERSHIP </div>
+            <div data-aos = "slide-right" class = "h-line mb-5 mt-2"></div>
+            <div class = "row">
+                <div class = "col-md-4">
+                    <div class = "staff text-center">
+                        <div class = "v-line"></div>
+                        <img class = "sector stru" src = "images/STRU-2.png" style = "position: absolute;">
+                        <img data-aos = "fade-in" data-aos-delay = "100" class = "char mt-2" id = "ahrens" src = "images/Ahrens_Parvis.png" height="600px"
+                             style = "position: relative" data-tilt>
+                    </div>
+                    <div data-aos  = "slide-up" class = "descript mt-5 mb-2 bg-black bg-opacity-10 p-4">
+                        <h4>Ahrens Parvis</h4>
+                        <h6>Director</h6>
+                        <div class = "h-line-fornav"></div>
+                        <p class = "direct-descript mt-4">
+                            Director of the Structural Section, which is involved in the study of the structures 
+                            and forms of the basic particles of living beings in Terra and how they impact the basic
+                            function of biological molecules.
+                        </p>
+                    </div>
+                </div>
+                <div class = "col-md-4">
+                    <div class = "staff text-center"> 
+                        <img class = "sector cmptctrl" src = "images/CMPT-2.png" style = "position: absolute">
+                        <img data-aos = "fade-in" class = "char mt-2" id = "kristen" src = "images/Kristen_Wright.png" height="600px"
+                             style = "position: relative" data-tilt>
+                    </div>
+                    <div data-aos = "slide-up" class = "descript mt-5 mb-2 bg-black bg-opacity-10 p-4">
+                        <h4>Kristen Wright</h4>
+                        <h6>Co-founder / Director</h6>
+                        <div class = "h-line-fornav"></div>
+                        <p class = "direct-descript mt-4">
+                            Considered as Rhine's Central leadership an the current control of the Components
+                            Control Section. She achieved her PhD in Particle Physics and co-founded Rhine Lab with
+                            Ms. Saria. 
+                        </p>
+                    </div>
+                </div>
+                <div class = "col-md-4">
+                    <div class = "staff text-center">
+                        <img class = "sector nrg" src = "images/NRG-2.png" style = "position: absolute">
+                        <img data-aos = "fade-in" data-aos-delay = "100" class = "char mt-2" id = "ferdinand" src = "images/Ferdinand_Clooney.png" height="600px"
+                             style = "position: relative" data-tilt>
+                    </div>
+                    <div data-aos = "slide-up" class = "descript mt-5 mb-2 bg-black bg-opacity-10 p-4">
+                        <h4>Ferdinand Clooney</h4>
+                        <h6>Director</h6>
+                        <div class = "h-line-fornav"></div>
+                        <p class = "direct-descript mt-4">
+                            Director of the Energy Section, which studies and exploits originium, sunlight, geotherm, and biotherm
+                            as thermal resources. This section also the storage and application of all forms of energy.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities -->
+    <section class = "facilities">
+        <div class = "container-fluid p-md-5 mb-2 mt-5">
+            <div data-aos = "fade-in" class = "header facilities mt-3">
+                FACILITIES
+            </div>
+            <div data-aos = "slide-right" class = "h-line mb-4 mt-2"></div>
+            <div class = "facilities-container row">
+                <div class = "text-information-container col-md-4 col-s-6">
+                    <div class = "text-information p-5">
+                        <h5 data-aos = "fade-in" class = "header facilities-info">Have a look at our facilities</h5>
+                        <p>Explore our many research facilities. Each facility is equipped with state-of-the-art
+                            and industry-standard technology you'll need to pursue your academic interests.
+                        </p>
+                    </div>
+                </div>
+                <div class = "carousel col-md-8">
+                    <div data-tilt data-aos = "zoom-in" id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+                        <ol class="carousel-indicators">
+                          <li data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"></li>
+                          <li data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"></li>
+                          <li data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"></li>
+                          <li data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3"></li>
+                          <li data-bs-target="#carouselExampleIndicators" data-bs-slide-to="4"></li>
+                          <li data-bs-target="#carouselExampleIndicators" data-bs-slide-to="5"></li>
+                        </ol>
+                        <div class="carousel-inner">
+                          <div class="carousel-item active">
+                            <img class="facility-images d-block w-100" src="images/facilities/38_g10_ecolab.png" alt="First slide">
+                            <div class = "carousel-caption d-none d-md-block">
+                                <h5>Eco Laboratory</h5>
+                                <p>Ecological Sector</p>
+                            </div>
+                          </div>
+                          <div class="carousel-item">
+                            <img class="facility-images d-block w-100" src="images/facilities/38_g17_corridor_symmetry.png" alt="Second slide">
+                            <div class = "carousel-caption d-none d-md-block">
+                                <h5>Originium Assimilation Laboratory</h5>
+                                <p>Originium Art Section</p>
+                            </div>
+                          </div>
+                          <div class="carousel-item">
+                            <img class="facility-images d-block w-100" src="images/facilities/38_g5_rhinelab_indoor.png" alt="Third slide">
+                            <div class = "carousel-caption d-none d-md-block">
+                                <h5>Testing Facility 001</h5>
+                                <p>Scientific Investigation Section</p>
+                            </div>
+                          </div>
+                          <div class="carousel-item">
+                            <img class="facility-images d-block w-100" src="images/facilities/38_g7_arc_on.png" alt="Third slide">
+                            <div class = "carousel-caption d-none d-md-block">
+                                <h5>Galleria Stellaria</h5>
+                                <p>Arc-01 | Project Horizon</p>
+                            </div>
+                          </div>
+                          <div class="carousel-item">
+                            <img class="facility-images d-block w-100" src="images/facilities/structural-section.png" alt="Third slide">
+                            <div class = "carousel-caption d-none d-md-block">
+                                <h5>Structural Section Lobby</h5>
+                                <p>Structural Section</p>
+                            </div>
+                          </div>
+                          <div class="carousel-item">
+                            <img class="facility-images d-block w-100" src="images/facilities/38_g3_rhinelab_corridor.png" alt="Third slide">
+                            <div class = "carousel-caption d-none d-md-block">
+                                <h5>Arc-01 Corridor</h5>
+                                <p>Arc-01 | Project Horizon</p>
+                            </div>
+                          </div>
+                          <div class = "carousel-caption d-none d-md-block">
+                        </div>
+                        </div>
+                        <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-bs-slide="prev">
+                          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                          <span class="sr-only"></span>
+                        </a>
+                        <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-bs-slide="next">
+                          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                          <span class="sr-only"></span>
+                        </a>
+                      </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section class = "projects">
+        <div class = "container-fluid mt-5 bg-gradient text-bg-dark p-md-5">
+            <div class = "header projects mt-5">
+                PROJECTS
+            </div>
+            <div class = "h-line mb-4 mt-3"></div>
+            <div class = "projects-container row">
+                <div class = "project-images text-center col-md-6">
+                    <img data-tilt data-aos = "flip-left" data-aos-delay = "200" class = "project-image shaft mb-4" src="images/facilities/38_ex03.png" width = "90%">
+                    <img data-tilt data-aos = "flip-left" class = "project-image hammer mb-4" src="images/facilities/H.A.M.H.R.R.png" width = "90%"> 
+                </div>
+                <div class = "project-data col-md-6">
+                    <div class = "project-information p-5">
+                        <h5 data-aos = "fade-in" class = "header project-info mb-4">Project Horizon Arc</h5>
+                        <p class = "project-information-text">
+                            Rhine Lab collaborated with the Department of Defense of Columbia during the development
+                            of the massive superweapon that far surpasses any form of artillery of any nation in Terra.
+                            Under this project, R.L. and the D.O.D. have built the Arc-01, a ring-shaped floating station
+                            launched by its energy source, the Synergistic Hyperbeam Amplifying and Focusing Tube (S.H.A.F.T.),
+                            which sends out laser beams upon its target in mid-air through its focus generator, the High-altitude
+                            Arrayed and Manuevarble Hyperbeam Receiver-Redirector (H.A.M.H.R.R.)
+                        </p>
+                    </div>
+                    <div class = "newsletter p-5 w-auto col-md-6 mb-5 bg-dark rounded-2">
+                        <h5>STAY UPDATED</h5>
+                        <p>Sign up for email to keep up with the latest news and project updates. </p>
+                        <form>
+                            <div class="form-group">
+                                <label class = "mb-2" for="exampleInputEmail1">Email address</label>
+                                <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" placeholder="Enter email">
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class = "container">
+            <div class = "row">
+                <div class = "col-md-7">
+                    <div class="row row-cols-1 row-col-log-5 g-2 g-lg-3">
+                        <div class="col-md-3">
+                            <div>
+                                <small>
+                                    <a onclick="document.getElementsByClassName('about')[0].scrollIntoView();" style = "cursor: none" class = "text-decoration-none">About Us</a>
+                                </small>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div>
+                                <small>
+                                    <a onclick = "document.getElementsByClassName('leadership')[0].scrollIntoView();" style = "cursor: none" class = "text-decoration-none">Leadership</a>
+                                </small>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div>
+                                <small>
+                                    <a onclick = "document.getElementsByClassName('facilities')[0].scrollIntoView();" style = "cursor: none" class = "text-decoration-none">Facilities</a>
+                                </small>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div>
+                                <small>
+                                    <a onclick = "document.getElementsByClassName('header projects')[0].scrollIntoView()" style = "cursor: none" class = "text-decoration-none">Projects</a>
+                                </small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class = "copy">
+                &copy; 2023 Rhine <span class = "dot">•</span> Lab
+            </div>
+        </div>
+    </footer>
+
+    <div class = "cursor cursor1"></div>
+    <div class = "cursor cursor2"></div>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 1200
+      });
+    </script>
+    <script type="text/javascript" src="vanilla-tilt.js"></script>
+    <script type="text/javascript" src = "script.js"></script>
+</body>
+</html>
